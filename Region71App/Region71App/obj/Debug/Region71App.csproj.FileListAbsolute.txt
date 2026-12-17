@@ -1,0 +1,9 @@
+D:\lessons\Region71App\Region71App\obj\Debug\Region71App.csproj.AssemblyReference.cache
+D:\lessons\Region71App\Region71App\obj\Debug\Region71App.Properties.Resources.resources
+D:\lessons\Region71App\Region71App\obj\Debug\Region71App.csproj.GenerateResource.cache
+D:\lessons\Region71App\Region71App\obj\Debug\Region71App.csproj.CoreCompileInputs.cache
+D:\lessons\Region71App\Region71App\bin\Debug\Region71App.exe.config
+D:\lessons\Region71App\Region71App\bin\Debug\Region71App.exe
+D:\lessons\Region71App\Region71App\bin\Debug\Region71App.pdb
+D:\lessons\Region71App\Region71App\obj\Debug\Region71App.exe
+D:\lessons\Region71App\Region71App\obj\Debug\Region71App.pdb
